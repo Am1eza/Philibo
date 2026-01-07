@@ -1,0 +1,21 @@
+---
+alwaysApply: true
+---
+# Tech Stack Specifications
+
+## Core
+* **Framework:** Next.js 14+ (App Router).
+* **Language:** TypeScript (Strict).
+* **State Management:** Zustand (Global store).
+
+## Styling & Assets
+* **CSS:** Tailwind CSS.
+* **Animation:** `framer-motion`.
+* **Icons:** `lucide-react`.
+* **Font:** `next/font/google` -> Vazirmatn.
+* **Components:** `shadcn/ui` (Only as a base, heavily customized to match Claymorphism).
+
+## Backend / Data (Future Proofing)
+* **Auth:** Supabase Auth (OTP).
+* **Database:** Supabase (Postgres).
+* **AI:** OpenAI API (GPT-4o), ElevenLabs (TTS).

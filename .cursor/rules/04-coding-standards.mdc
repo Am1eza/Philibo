@@ -1,0 +1,21 @@
+---
+alwaysApply: true
+---
+# Coding Standards
+
+## 1. Localization (RTL & Farsi)
+* **HTML:** Ensure `<html dir="rtl" lang="fa">`.
+* **Hardcoded Text:** All UI text must be meaningful **Farsi**.
+    * ✅ Correct: `title="ساخت داستان جادویی"`
+    * ❌ Incorrect: `title="Create Magic Story"`
+* **Naming:** Variable names in English, Content in Farsi.
+
+## 2. Component Structure
+* Use Functional Components with Named Exports.
+* **Props:** Define explicit TypeScript interfaces.
+* **Separation:** Logic hooks inside `/hooks`, UI components inside `/components`.
+
+## 3. Best Practices
+* **Mobile First:** Write Tailwind classes for mobile first, then `md:` and `lg:`.
+* **Accessibility:** Use semantic HTML (`<main>`, `<section>`, `<button>`).
+* **Errors:** Handle errors gracefully (e.g., "اتصال اینترنت را چک کنید" instead of "Network Error").

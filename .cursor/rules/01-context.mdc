@@ -1,0 +1,18 @@
+---
+alwaysApply: true
+---
+# Project Context: PhiliBo
+
+## 🌟 Vision
+PhiliBo is an interactive "Parenting & Edutainment" platform using Generative AI.
+We create personalized stories for children (ages 3-8) to help with psychological growth (CBT methods) and implicit English learning.
+
+## 🎯 Target Audience
+1.  **End Users:** Children (3-8 years). Interface must be intuitive, magical, and visual.
+2.  **Customers:** Parents. Interface (Dashboard) must be scientific, clean, and reassuring.
+
+## 🧩 Core Features (The "Why")
+* **The Magic Portal:** A gamified onboarding experience (Not a form).
+* **Story Lab:** Input parameters (Mood, Hero, Theme) to generate stories.
+* **Immersive Reader:** 2.5D Parallax illustrations + Bilingual text highlighting.
+* **ParentOS:** Data-driven dashboard for emotional tracking.

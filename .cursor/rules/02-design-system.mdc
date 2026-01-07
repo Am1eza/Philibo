@@ -1,0 +1,30 @@
+---
+alwaysApply: true
+---
+# Design System: "Soft Magic"
+
+## 🎨 Philosophy
+The UI should feel like a high-quality animation. Think "Soft Claymorphism" mixed with "Glassmorphism".
+* **Keywords:** Tactile, Soft, Safe, Premium, Whimsical.
+
+## 🌈 Color Palette (Psychology-Based)
+* **Background:** `#FDFCF8` (Warm Cream) - Avoid pure white.
+* **Action (Energy):** `#FFD700` (Gold) -> `#F59E0B` (Amber).
+* **Calm (Sleep):** `#A5B4FC` (Soft Indigo) -> `#6366F1` (Indigo).
+* **Text:** `#1E293B` (Slate 800) - Avoid pure black.
+
+## 🖼 UI Components
+* **Clay Cards:** `bg-white`, `rounded-3xl`, `shadow-xl`, `shadow-inner` (for volume).
+* **Glass Overlays:** `bg-white/30`, `backdrop-blur-md`.
+* **Typography:** "Vazirmatn" (Google Font). Large headings, rounded look.
+
+## ✨ Animations (Framer Motion)
+* **Interactions:** All buttons must scale on hover/tap.
+    * `whileHover={{ scale: 1.05 }}`
+    * `whileTap={{ scale: 0.95 }}`
+* **Transitions:** Use `AnimatePresence` for page transitions.
+* **Parallax:** Use scroll-triggered movements for illustrations.
+
+## 🚫 Visual Constraints
+* **NO EMOJIS:** Use `lucide-react` icons (rounded style).
+* **No Sharp Edges:** Everything must be `rounded-2xl` or `rounded-full`.
